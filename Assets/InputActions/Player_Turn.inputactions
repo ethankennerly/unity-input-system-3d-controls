@@ -1,0 +1,78 @@
+{
+    "name": "Player_Turn",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "6fd4cec2-3b52-4452-baf5-d7ff339f2c71",
+            "actions": [
+                {
+                    "name": "Turn",
+                    "type": "Value",
+                    "id": "55c8eed5-e9ab-4f36-89b1-6c6e0d9e71f1",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "1DAxis",
+                    "id": "cbcaec28-9aa6-4b55-84fc-8f9b238179b0",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "Negative",
+                    "id": "3ad4488e-5995-4b19-9c23-0b0ec483bd38",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "Positive",
+                    "id": "82f5ba35-db43-41e8-9263-24f1e6196efe",
+                    "path": "<Keyboard>/d",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "01ac4344-59e9-47ad-b9ce-3f735b3b0dec",
+                    "path": "<Mouse>/delta/x",
+                    "interactions": "",
+                    "processors": "scale(factor=0.1)",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "360b4341-4506-457a-a896-62ef887ebf79",
+                    "path": "<Gamepad>/rightStick/x",
+                    "interactions": "",
+                    "processors": "stickDeadzone(min=0.2,max=0.95)",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
